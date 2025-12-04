@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-11T04:09:33Z" name="Automation" finished-at="2025-11-11T04:09:33Z" duration-ms="152">
+    <groups>
+    </groups>
+    <test started-at="2025-11-11T04:09:33Z" name="login" finished-at="2025-11-11T04:09:33Z" duration-ms="46">
+      <class name="com.training.testng.Annotations2">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:com.training.testng.Annotations2@56a6d5a6]" started-at="2025-11-10T20:09:33Z" name="beforeTest" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="before()[pri:0, instance:com.training.testng.Annotations2@56a6d5a6]" started-at="2025-11-10T20:09:33Z" name="before" finished-at="2025-11-10T20:09:33Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method signature="test1()[pri:0, instance:com.training.testng.Annotations2@56a6d5a6]" started-at="2025-11-10T20:09:33Z" name="test1" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.training.testng.Annotations2@56a6d5a6]" started-at="2025-11-10T20:09:33Z" name="after" finished-at="2025-11-10T20:09:33Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+        <test-method signature="test2()[pri:0, instance:com.training.testng.Annotations2@56a6d5a6]" started-at="2025-11-10T20:09:33Z" name="test2" finished-at="2025-11-10T20:09:33Z" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="before()[pri:0, instance:com.training.testng.Annotations2@56a6d5a6]" started-at="2025-11-10T20:09:33Z" name="before" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.training.testng.Annotations2@56a6d5a6]" started-at="2025-11-10T20:09:33Z" name="after" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:com.training.testng.Annotations2@56a6d5a6]" started-at="2025-11-10T20:09:33Z" name="afterClass" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- com.training.testng.Annotations2 -->
+      <class name="com.training.testng.Annotations1">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:com.training.testng.Annotations1@18ce0030]" started-at="2025-11-10T20:09:33Z" name="beforeClass" finished-at="2025-11-10T20:09:33Z" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="before()[pri:0, instance:com.training.testng.Annotations1@18ce0030]" started-at="2025-11-10T20:09:33Z" name="before" finished-at="2025-11-10T20:09:33Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method signature="test1()[pri:0, instance:com.training.testng.Annotations1@18ce0030]" started-at="2025-11-10T20:09:33Z" name="test1" finished-at="2025-11-10T20:09:33Z" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.training.testng.Annotations1@18ce0030]" started-at="2025-11-10T20:09:33Z" name="after" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+        <test-method is-config="true" signature="before()[pri:0, instance:com.training.testng.Annotations1@18ce0030]" started-at="2025-11-10T20:09:33Z" name="before" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method signature="test2()[pri:0, instance:com.training.testng.Annotations1@18ce0030]" started-at="2025-11-10T20:09:33Z" name="test2" finished-at="2025-11-10T20:09:33Z" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.training.testng.Annotations1@18ce0030]" started-at="2025-11-10T20:09:33Z" name="after" finished-at="2025-11-10T20:09:33Z" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+      </class> <!-- com.training.testng.Annotations1 -->
+    </test> <!-- login -->
+    <test started-at="2025-11-11T04:09:33Z" name="Accounts" finished-at="2025-11-11T04:09:33Z" duration-ms="20">
+      <class name="com.training.testng.Annotations4">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:com.training.testng.Annotations4@778d1062]" started-at="2025-11-10T20:09:33Z" name="beforeTest" finished-at="2025-11-10T20:09:33Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:com.training.testng.Annotations4@778d1062]" started-at="2025-11-10T20:09:33Z" name="beforeClass" finished-at="2025-11-10T20:09:33Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="before()[pri:0, instance:com.training.testng.Annotations4@778d1062]" started-at="2025-11-10T20:09:33Z" name="before" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method signature="test1()[pri:0, instance:com.training.testng.Annotations4@778d1062]" started-at="2025-11-10T20:09:33Z" name="test1" finished-at="2025-11-10T20:09:33Z" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.training.testng.Annotations4@778d1062]" started-at="2025-11-10T20:09:33Z" name="after" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+        <test-method signature="test2()[pri:0, instance:com.training.testng.Annotations4@778d1062]" started-at="2025-11-10T20:09:33Z" name="test2" finished-at="2025-11-10T20:09:33Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="before()[pri:0, instance:com.training.testng.Annotations4@778d1062]" started-at="2025-11-10T20:09:33Z" name="before" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.training.testng.Annotations4@778d1062]" started-at="2025-11-10T20:09:33Z" name="after" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+      </class> <!-- com.training.testng.Annotations4 -->
+      <class name="com.training.testng.Annotations3">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.training.testng.Annotations3@2b6faea6]" started-at="2025-11-10T20:09:33Z" name="beforeSuite" finished-at="2025-11-10T20:09:33Z" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method signature="test1()[pri:0, instance:com.training.testng.Annotations3@2b6faea6]" started-at="2025-11-10T20:09:33Z" name="test1" finished-at="2025-11-10T20:09:33Z" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="before()[pri:0, instance:com.training.testng.Annotations3@2b6faea6]" started-at="2025-11-10T20:09:33Z" name="before" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.training.testng.Annotations3@2b6faea6]" started-at="2025-11-10T20:09:33Z" name="after" finished-at="2025-11-10T20:09:33Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+        <test-method is-config="true" signature="before()[pri:0, instance:com.training.testng.Annotations3@2b6faea6]" started-at="2025-11-10T20:09:33Z" name="before" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- before -->
+        <test-method signature="test2()[pri:0, instance:com.training.testng.Annotations3@2b6faea6]" started-at="2025-11-10T20:09:33Z" name="test2" finished-at="2025-11-10T20:09:33Z" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="after()[pri:0, instance:com.training.testng.Annotations3@2b6faea6]" started-at="2025-11-10T20:09:33Z" name="after" finished-at="2025-11-10T20:09:33Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after -->
+      </class> <!-- com.training.testng.Annotations3 -->
+    </test> <!-- Accounts -->
+  </suite> <!-- Automation -->
+</testng-results>

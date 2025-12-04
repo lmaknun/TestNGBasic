@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name ="Automation">
+
+<test name ="login">
+<classes>
+	<class name ="com.training.testng.Annotations1"/>
+	<class name ="com.training.testng.Annotations2"/>
+</classes>
+</test>
+
+<test name ="Accounts">
+<classes>
+	<class name ="com.training.testng.Annotations3"/>
+	<class name ="com.training.testng.Annotations4"/>
+</classes>
+</test>
+
+
+</suite>
